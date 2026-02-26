@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --omach-bg: #0a0a0a;
+  --omach-panel: #111111;
+  --omach-border: #1f1f1f;
+  --omach-muted: #6b6b6b;
+  --omach-accent: #e8e8e8;
+}
+
+body {
+  @apply bg-[#0a0a0a] text-[#e8e8e8] antialiased;
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+/* Bottom player always on top */
+#global-player {
+  z-index: 9999;
+}
